@@ -15,5 +15,13 @@
       "database_name": "luxe-hotel-booking-auth",
       "database_id": "88e3b7d3-40f3-488f-b85f-5cdafb97227d"
     }
-  ]
+  ],
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_id": "6a6437a5-ff24-4289-b0bc-7e2788a5b792"
+      }
+    ]
+  }
 }
