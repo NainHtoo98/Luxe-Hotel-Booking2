@@ -72,6 +72,11 @@ export function AuthModal({ isOpen, onClose, defaultMode = 'login', prefillEmail
         setError('ပထမဆုံးအကြိမ် ပြင်ဆင်ရန် လိုအပ်ပါသည် — အောက်တွင် လုံခြုံသော Admin စကားဝှက် သတ်မှတ်ပါ။');
         return;
       }
+      if (err?.needsRegistration) {
+        setMode('register');
+        setError('ဤအကောင့်အတွက် စကားဝှက် မသတ်မှတ်ရသေးပါ။ အောက်တွင် အကောင့်ဖွင့်ခြင်းကို အပြီးသတ်ပါ။');
+        return;
+      }
       setError(err.message || 'အကောင့်ဝင်ရောက်မှု မအောင်မြင်ပါ');
     }
   };

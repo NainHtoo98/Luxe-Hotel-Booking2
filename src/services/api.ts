@@ -269,6 +269,7 @@ export const api = {
       }
       const error = new Error(errData.error || 'Login failed');
       (error as any).needsAdminSetup = Boolean(errData.needsAdminSetup);
+      (error as any).needsRegistration = Boolean(errData.needsRegistration);
       throw error;
     }
     return res.json();
