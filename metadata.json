@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Hotel Booking System",
+  "description": "Complete professional luxury hotel booking and management system with room management, secure bookings, Supabase auth/DB, and Stripe payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

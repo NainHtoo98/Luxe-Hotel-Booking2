@@ -1,0 +1,388 @@
+{
+  "settings": {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "hotel_name": "NHA-Luxe Hotel & Resorts",
+    "tagline": "Timeless Elegance & Unrivaled Luxury",
+    "email": "concierge@luxehotel.com",
+    "phone": "+1 (800) 555-LUXE",
+    "address": "100 Grand Avenue, Beverly Hills, CA 90210",
+    "check_in_time": "15:00:00",
+    "check_out_time": "11:00:00",
+    "cancellation_policy": "Check-in မတိုင်မီ ၄၈ နာရီအလိုအထိ အခမဲ့ ပယ်ဖျက်နိုင်ပါသည်။ ထို့နောက်ပိုင်း ပယ်ဖျက်ပါက ပထမည အခန်းခ ကျသင့်မည်ဖြစ်ပါသည်။",
+    "currency": "USD",
+    "currency_symbol": "$"
+  },
+  "room_types": [
+    {
+      "id": "11111111-1111-1111-1111-111111111101",
+      "name": "Deluxe အဆင့်မြင့်အခန်း",
+      "slug": "deluxe-room",
+      "description": "မြို့ပြ သို့မဟုတ် ဥယျာဉ်ရှုခင်းများပါဝင်သော ကျယ်ဝန်းသပ်ရပ်သည့် အဆင့်မြင့်အခန်းများ။"
+    },
+    {
+      "id": "11111111-1111-1111-1111-111111111102",
+      "name": "Executive အမှုဆောင် Suite",
+      "slug": "executive-suite",
+      "description": "သီးသန့်ဧည့်ခန်းနှင့် Executive Lounge ဝင်ခွင့်ပါဝင်သော ဇိမ်ခံ Suite အခန်းများ။"
+    },
+    {
+      "id": "11111111-1111-1111-1111-111111111103",
+      "name": "Penthouse အပေါ်ဆုံးထပ် ဇိမ်ခံအခန်း",
+      "slug": "penthouse",
+      "description": "အပေါ်ဆုံးထပ်တွင် မြင်ကွင်းကျယ် ပင်လယ်ရှုခင်းနှင့် သီးသန့်ဝရန်တာပါဝင်သော အထူးဇိမ်ခံအခန်း။"
+    },
+    {
+      "id": "11111111-1111-1111-1111-111111111104",
+      "name": "Presidential သမ္မတအဆင့် Villa",
+      "slug": "presidential-villa",
+      "description": "ကိုယ်ပိုင် Butler ဝန်ဆောင်မှု၊ Infinity ရေကူးကန်နှင့် အိပ်ခန်းများစွာပါဝင်သော သီးသန့် Villa။"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "22222222-2222-2222-2222-222222222001",
+      "room_number": "101",
+      "name": "Royal Deluxe Ocean View — ပင်လယ်ရှုခင်း အဆင့်မြင့်အခန်း",
+      "room_type_id": "11111111-1111-1111-1111-111111111101",
+      "description": "ကြမ်းပြင်မှ မျက်နှာကြက်အထိ မှန်ပြတင်းပေါက်ကြီးများမှတစ်ဆင့် ပြာလဲ့နေသော ပင်လယ်ပြင်ရှုခင်းကို ကြည့်ရှုခံစားရင်း King Size ကုတင်ကြီး၊ အီတလီစကျင်ကျောက် ရေချိုးခန်းနှင့် ခေတ်မီဖျော်ဖြေရေးစနစ်များဖြင့် သက်သောင့်သက်သာ အနားယူလိုက်ပါ။",
+      "price_per_night": 450,
+      "max_adults": 2,
+      "max_children": 1,
+      "size_sqm": 55,
+      "bed_type": "King Size ကုတင်ကြီး",
+      "status": "available",
+      "featured": true,
+      "images": [
+        {
+          "id": "img-1",
+          "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": true
+        },
+        {
+          "id": "img-2",
+          "image_url": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": false
+        }
+      ],
+      "amenities": [
+        {
+          "id": "am-1",
+          "amenity_name": "မြန်နှုန်းမြင့် Wi-Fi",
+          "icon": "wifi"
+        },
+        {
+          "id": "am-2",
+          "amenity_name": "ပင်လယ်ပြင်ရှုခင်း",
+          "icon": "eye"
+        },
+        {
+          "id": "am-3",
+          "amenity_name": "လေအေးပေးစက်",
+          "icon": "wind"
+        },
+        {
+          "id": "am-4",
+          "amenity_name": "Mini Bar",
+          "icon": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222002",
+      "room_number": "202",
+      "name": "Grand Executive Suite — အမှုဆောင် အထူးအခန်းတွဲ",
+      "room_type_id": "11111111-1111-1111-1111-111111111102",
+      "description": "အဆင့်အတန်းမြင့် ခရီးသွားဧည့်သည်များအတွက် အထူးဒီဇိုင်းထုတ်ထားပြီး ကိုယ်ပိုင်ဧည့်ခန်းငယ်၊ Nespresso ကော်ဖီဘား၊ အဝတ်လဲခန်းကျယ်နှင့် ညနေခင်း အခမဲ့ ရှန်ပိန်ဝန်ဆောင်မှုတို့ ပါဝင်ပါသည်။",
+      "price_per_night": 780,
+      "max_adults": 3,
+      "max_children": 2,
+      "size_sqm": 85,
+      "bed_type": "Super King ကုတင်ကြီး",
+      "status": "available",
+      "featured": true,
+      "images": [
+        {
+          "id": "img-3",
+          "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": true
+        },
+        {
+          "id": "img-4",
+          "image_url": "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": false
+        }
+      ],
+      "amenities": [
+        {
+          "id": "am-5",
+          "amenity_name": "Executive Lounge ဝင်ခွင့်",
+          "icon": "award"
+        },
+        {
+          "id": "am-6",
+          "amenity_name": "သီးသန့် ဧည့်ခန်းငယ်",
+          "icon": "home"
+        },
+        {
+          "id": "am-7",
+          "amenity_name": "Nespresso ကော်ဖီစက်",
+          "icon": "coffee"
+        },
+        {
+          "id": "am-8",
+          "amenity_name": "စကျင်ကျောက် ရေစိမ်ကန်",
+          "icon": "droplet"
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222003",
+      "room_number": "303",
+      "name": "Imperial Sunset Penthouse — နေဝင်ချိန်ရှုခင်း Penthouse",
+      "room_type_id": "11111111-1111-1111-1111-111111111103",
+      "description": "အပေါ်ဆုံးထပ်တစ်ထပ်လုံးကို နေရာယူထားသော ဤ Penthouse တွင် ၃၆၀ ဒီဂရီ မြင်ကွင်းကျယ်ရှုခင်း၊ ခေါင်မိုးထပ် သီးသန့် Jacuzzi၊ Grand Piano စန္ဒရားကြီးနှင့် ၂၄ နာရီ သီးသန့် Butler ဝန်ဆောင်မှုတို့ ပါဝင်ပါသည်။",
+      "price_per_night": 1500,
+      "max_adults": 4,
+      "max_children": 2,
+      "size_sqm": 180,
+      "bed_type": "King Size ကုတင် ၂ လုံး",
+      "status": "available",
+      "featured": true,
+      "images": [
+        {
+          "id": "img-5",
+          "image_url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": true
+        },
+        {
+          "id": "img-6",
+          "image_url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": false
+        }
+      ],
+      "amenities": [
+        {
+          "id": "am-9",
+          "amenity_name": "ခေါင်မိုးထပ် သီးသန့် Jacuzzi",
+          "icon": "hot-tub"
+        },
+        {
+          "id": "am-10",
+          "amenity_name": "၂၄ နာရီ Butler ဝန်ဆောင်မှု",
+          "icon": "user-check"
+        },
+        {
+          "id": "am-11",
+          "amenity_name": "Grand Piano စန္ဒရားကြီး",
+          "icon": "music"
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222004",
+      "room_number": "404",
+      "name": "Garden Oasis Villa — ဥယျာဉ်အပန်းဖြေ ဗီလာ",
+      "room_type_id": "11111111-1111-1111-1111-111111111104",
+      "description": "စိမ်းလန်းစိုပြေသော အပူပိုင်းဥယျာဉ်များဖြင့် ဝန်းရံထားသည့် တိတ်ဆိတ်အေးချမ်းသော သီးသန့်အပန်းဖြေနေရာဖြစ်ပြီး ကိုယ်ပိုင် Plunge Pool ရေကူးကန်ငယ်၊ ပြင်ပမိုးရေချိုးခန်းနှင့် နေပူစာလှုံရန် ဝရန်တာကျယ်တို့ ပါဝင်ပါသည်။",
+      "price_per_night": 1200,
+      "max_adults": 4,
+      "max_children": 2,
+      "size_sqm": 150,
+      "bed_type": "California King ကုတင်ကြီး",
+      "status": "available",
+      "featured": true,
+      "images": [
+        {
+          "id": "img-7",
+          "image_url": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": true
+        }
+      ],
+      "amenities": [
+        {
+          "id": "am-12",
+          "amenity_name": "သီးသန့် Plunge Pool ရေကူးကန်",
+          "icon": "waves"
+        },
+        {
+          "id": "am-13",
+          "amenity_name": "အပူပိုင်း ဥယျာဉ်ဝရန်တာ",
+          "icon": "sun"
+        }
+      ]
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222005",
+      "room_number": "105",
+      "name": "Classic City View Room — မြို့ပြရှုခင်း ဂန္ထဝင်အခန်း",
+      "room_type_id": "11111111-1111-1111-1111-111111111101",
+      "description": "သက်ဝင်လှုပ်ရှားနေသော မြို့ပြကောင်းကင်ယံရှုခင်းကို ကြည့်ရှုခံစားနိုင်သည့် သပ်ရပ်တိတ်ဆိတ်သော အခန်းဖြစ်ပြီး မြန်နှုန်းမြင့် Wi-Fi၊ နူးညံ့သော ညဝတ်ရုံများနှင့် အဆင့်မြင့် ရေချိုးခန်းသုံးပစ္စည်းများ ပြည့်စုံစွာ ပါဝင်ပါသည်။",
+      "price_per_night": 320,
+      "max_adults": 2,
+      "max_children": 1,
+      "size_sqm": 42,
+      "bed_type": "Queen Size ကုတင်ကြီး",
+      "status": "available",
+      "featured": false,
+      "images": [
+        {
+          "id": "img-8",
+          "image_url": "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&q=80&w=1200",
+          "is_primary": true
+        }
+      ],
+      "amenities": [
+        {
+          "id": "am-14",
+          "amenity_name": "မြန်နှုန်းမြင့် Wi-Fi",
+          "icon": "wifi"
+        },
+        {
+          "id": "am-15",
+          "amenity_name": "မြို့ပြရှုခင်း",
+          "icon": "building"
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b-1",
+      "booking_reference": "LUXE-98214",
+      "user_id": "user-demo-1",
+      "room_id": "22222222-2222-2222-2222-222222222001",
+      "check_in_date": "2026-06-10",
+      "check_out_date": "2026-06-15",
+      "adults": 2,
+      "children": 0,
+      "total_nights": 5,
+      "price_per_night": 450,
+      "tax_amount": 337.5,
+      "total_price": 2587.5,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "special_requests": "High floor preferred, honeymoon setup.",
+      "guest_full_name": "Eleanor Vance",
+      "guest_email": "eleanor.vance@example.com",
+      "guest_phone": "+1 (555) 234-5678",
+      "created_at": "2026-12-07T08:06:04.902Z"
+    },
+    {
+      "id": "booking-1796630917353",
+      "booking_reference": "LUXE-17096",
+      "user_id": "user-demo-1",
+      "room_id": "22222222-2222-2222-2222-222222222004",
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-11",
+      "adults": 1,
+      "children": 0,
+      "total_nights": 3,
+      "price_per_night": 1200,
+      "tax_amount": 540,
+      "total_price": 4140,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "special_requests": "Hello",
+      "guest_full_name": "Naing Htoo Aung",
+      "guest_email": "eleanor.vance@example.com",
+      "guest_phone": "+1 (555) 234-5678",
+      "created_at": "2026-12-07T08:08:37.353Z"
+    },
+    {
+      "id": "booking-1796631421816",
+      "booking_reference": "LUXE-46727",
+      "user_id": "user-1796631358121",
+      "room_id": "22222222-2222-2222-2222-222222222001",
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-11",
+      "adults": 1,
+      "children": 0,
+      "total_nights": 3,
+      "price_per_night": 450,
+      "tax_amount": 202.5,
+      "total_price": 1552.5,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "special_requests": "Hello Here",
+      "guest_full_name": "nainghtooa088",
+      "guest_email": "nainghtooa088@gmail.com",
+      "guest_phone": "09956747728",
+      "created_at": "2026-12-07T08:17:01.816Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "user-admin",
+      "email": "admin@luxehotel.com",
+      "full_name": "Arthur Pendelton (Admin)",
+      "phone": "+1 (555) 000-LUXE",
+      "role": "admin",
+      "created_at": "2026-12-07T08:06:04.902Z"
+    },
+    {
+      "id": "user-demo-1",
+      "email": "eleanor.vance@example.com",
+      "full_name": "Eleanor Vance",
+      "phone": "+1 (555) 234-5678",
+      "role": "customer",
+      "created_at": "2026-12-07T08:06:04.902Z"
+    },
+    {
+      "id": "user-1796631358121",
+      "email": "nainghtooa088@gmail.com",
+      "full_name": "nainghtooa088",
+      "role": "customer",
+      "created_at": "2026-12-07T08:15:58.121Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "p-1",
+      "booking_id": "b-1",
+      "stripe_session_id": "cs_test_mock_98214",
+      "stripe_payment_intent_id": "pi_test_mock_98214",
+      "amount": 2587.5,
+      "currency": "usd",
+      "status": "succeeded",
+      "payment_method": "card",
+      "receipt_url": "https://pay.stripe.com/receipts/mock",
+      "created_at": "2026-12-07T08:06:04.902Z"
+    },
+    {
+      "id": "pay-1796630918230",
+      "booking_id": "booking-1796630917353",
+      "stripe_session_id": "cs_test_fallback_1796630918230",
+      "amount": 4140,
+      "currency": "usd",
+      "status": "succeeded",
+      "created_at": "2026-12-07T08:08:38.230Z"
+    },
+    {
+      "id": "pay-1796631422691",
+      "booking_id": "booking-1796631421816",
+      "stripe_session_id": "cs_test_fallback_1796631422691",
+      "amount": 1552.5,
+      "currency": "usd",
+      "status": "succeeded",
+      "created_at": "2026-12-07T08:17:02.691Z"
+    },
+    {
+      "id": "pay-1796631493743",
+      "booking_id": "b-1",
+      "stripe_session_id": "cs_test_fallback_1796631493743",
+      "amount": 2587.5,
+      "currency": "usd",
+      "status": "succeeded",
+      "created_at": "2026-12-07T08:18:13.743Z"
+    },
+    {
+      "id": "pay-1796631548457",
+      "booking_id": "b-1",
+      "stripe_session_id": "cs_test_fallback_1796631548457",
+      "amount": 2587.5,
+      "currency": "usd",
+      "status": "succeeded",
+      "created_at": "2026-12-07T08:19:08.457Z"
+    }
+  ]
+}
